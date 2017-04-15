@@ -8,7 +8,7 @@
 This app will be written for Python 3. 
 
 ## Installing on Windows
-Python doesn't come bundled with Windows and there's no package manager on Windows, so installing Python and Python packages is a pain. I recommend installing Python using the [Anaconda][anaconda] distribution, which is basically a big package that contains Python and a bunch of scientific libraries that have been tested to work with each other. Anaconda also comes with a package manager, which makes installing/uninstalling libraries way easier.
+Python doesn't come bundled with Windows and there's no package manager on Windows, so installing Python and Python packages is a pain. I recommend installing Python using the [Anaconda][anaconda] distribution, which is basically a big package that contains Python and a bunch of scientific libraries that have been tested to work with each other. Anaconda also comes with a package manager, which makes installing/uninstalling libraries way easier. Anaconda weighs in at a few GB due to the number of packages that it installs by default, so if you just want Python and the package manager you can install [Miniconda][miniconda].
 
 ## Installing on macOS, Linux
 I would still recommend installing Anaconda so that your development version of Python doesn't interact with the version of Python bundled with the operating system. If you refuse to install Anaconda, you can use your package manager on Linux or [Homebrew][homebrew] on macOS to install Python 3 and any other dependencies.
@@ -31,3 +31,4 @@ Tests will be written using `pytest`. Details will be added as things progress.
 [homebrew]: https://brew.sh
 [git-tutorial]: https://www.liquidlight.co.uk/blog/article/git-for-beginners-an-overview-and-basic-workflow/
 [virtualenv]: http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/
+[miniconda]: https://conda.io/miniconda.html
