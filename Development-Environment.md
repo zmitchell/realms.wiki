@@ -25,7 +25,7 @@ One of the dependencies that the project installs is `flake8`, which is a linter
 I highly recommend a text editor like Sublime Text or Atom with support for a `flake8` plugin. This will allow you to lint as you write the code. If you're using Sublime Text, install Sublime Text [package management][packages], restart Sublime Text, then install the `SublimeLinter-flake8` plugin via Cmd-Shift-P or Ctrl-Shift-P.
 
 # Git<a name="#git"></a>
-`git` is popular, but kind of sucks to use from the command line. I recommend a GUI app like SourceTree (free, what I use) or GitHub Desktop (also free). If you've never used `git` before, you can read the Bible [here][git-book]. If you don't have an entire week to read the book, you can read a short tutorial [here][git-tutorial].
+`git` is popular, but kind of sucks to use from the command line. I recommend a free GUI app like [GitKraken][gitkraken], [SourceTree][sourcetree], or [GitHub Desktop][ghdesktop]. GitKraken looks nice, but it's a whopping 240MB. SourceTree doesn't have the greatest interface on Windows. GitHub Desktop feels overly simplified. They all have their quirks, so just pick one and try it out. If you've never used `git` before, you can read the Bible [here][git-book]. If you don't have an entire week to read the book, you can read a short tutorial [here][git-tutorial].
 
 # Testing<a name="#testing"></a>
 Tests will be written using `pytest`. Details will be added as things progress.
@@ -38,3 +38,6 @@ Tests will be written using `pytest`. Details will be added as things progress.
 [virtualenv]: http://python-guide-pt-br.readthedocs.io/en/latest/dev/virtualenvs/
 [miniconda]: https://conda.io/miniconda.html
 [packages]: https://packagecontrol.io/installation
+[gitkraken]: https://www.gitkraken.com
+[sourcetree]: https://www.sourcetreeapp.com
+[ghdesktop]: https://desktop.github.com
