@@ -88,8 +88,7 @@ class Rectangle(object):
 - Property names should be nouns and method names should be verbs.
 - The variable names `data` and `value` should be avoided as they are ambiguous as to their contents.
 - Method names containing `handle` should be avoided as their effects are ambiguous.
-
-In general, long unambiguous names are preferred to short ambiguous names
+- In general, long unambiguous names are preferred to short ambiguous names
 
 [code-style]: http://python-guide-pt-br.readthedocs.io/en/latest/writing/style/#code-style
 [docstrings]: http://romanvm.pythonanywhere.com/post/autodocumenting-your-python-code-sphinx-part-i-5/
